@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Simon-Says</title>
+</head>
+<body>
+    <h1 id="heading">Simon Says Game</h1>
+    <p id="para">Press any key to start the game</p>
+   <div class="msg-container hide">
+        <p id="msg"></p>
+        <button id="new-btn">New Game</button>
+    </div>
+    <main>
+        <div id="outer">
+          <div id="inner">
+
+                <button class="btn" id="red"></button>
+                <button class="btn" id="green"></button>
+                <button class="btn" id="blue"></button>
+                <button class="btn" id="yellow"></button>
+          </div>
+        </div>
+        <p id="score">Score: 0</p>
+<p id="highScore">High Score: 0</p>
+
+    </main>
+    <button id="toggle-dark">🌙 Dark Mode</button>
+<script src="simon.js"></script>
+</body>
+<footer id="footer">
+  <p>Made with ❤️ by <span style="margin-left: 3px;">Priyanshu Tripathi</span></p>
+</footer>
+</html>
